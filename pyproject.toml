@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "music-recommendation-engine"
+version = "0.1.0"
+description = "Music-recommendation via NLP + Waveform Analysis"
+authors = [{ name = "Shubh Pundir" }]
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "dotenv>=0.9.9",
+    "ffmpeg>=1.4",
+    "ffprobe>=0.5",
+    "numpy>=2.2.4",
+    "psycopg2>=2.9.10",
+    "pymongo>=4.12.0",
+    "requests>=2.32.3",
+    "yt-dlp>=2025.3.31",
+]
